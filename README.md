@@ -26,8 +26,8 @@
 
 
 
-### Name:Abhilash B
-### Register Number: 26017628
+### Name:Jaiharikumar S
+### Register Number: 26013148
 
 ## RESULT:
  ### Thus the displacement,acceleration & velocity a  analysis for the given four bar chain mechanism is simulated.
